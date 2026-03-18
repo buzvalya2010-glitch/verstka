@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaldi:wght@400;700&family=Jersey+25&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1784px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.flex {
+    display: flex;
+}
+
+:root {
+    --main-color: black;
+}
+
+/* ------------------------------------header -----------------------*/
+.header-wrap {
+    height: 112px;
+    background-color: var(--main-color);
+    padding-left: 17px;
+    gap: 738px;
+
+    .header-logo {
+        gap: 92px;
+        align-items: center;
+
+        .header-menu {
+            gap: 79px;
+
+            a {
+                font-family: "Jaldi", sans-serif;
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 72%;
+                color: #808080;
+            }
+        }
+    }
+
+    .header-buttons {
+        gap: 31px;
+        align-items: center;
+    }
+}
+
+/*------------------------------------- sec1-wrap ----------------------*/
+.sec1-wrap {
+    gap: 10px;
+    align-items: center;
+
+
+    .sec1-info {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        h1 {
+            font-family: "Jersey 25", sans-serif;
+            font-weight: 400;
+            font-size: 128px;
+            line-height: 100%;
+            color: var(--main-color);
+            margin-bottom: 42px;
+
+        }
+
+        p {
+            text-align: center;
+            width: 523px;
+            height: 117px;
+            font-family: "Inter", sans-serif;
+            font-weight: 400;
+            font-size: 32px;
+            line-height: 100%;
+            color: var(--main-color);
+            margin-bottom: 104px;
+        }
+
+        button {
+            width: 231px;
+            height: 78px;
+            border-radius: 15px;
+            border: none;
+            font-family: "Inter", sans-serif;
+            font-weight: 600;
+            font-size: 24px;
+            line-height: 100%;
+            background-color: #2D85F3;
+            color: white;
+        }
+    }
+}
+
+/*------------------------------------- sec2-wrap ----------------------*/
+.sec2-wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: minmax(192px, auto);
+    margin-top: 80px;
+
+    .sec2-cont {
+        margin-top: 39px;
+
+        .sec2-text {
+            place-items: center;
+
+            h1 {
+                margin-top: 35px;
+                color: #FB4A9D;
+                font-family: "Inter", sans-serif;
+                font-weight: 600;
+                font-size: 32px;
+                line-height: 100%;
+                letter-spacing: 0%;
+
+            }
+
+            p {
+                margin-top: 31px;
+                font-family: "Inter", sans-serif;
+                font-weight: 600;
+                font-size: 32px;
+                line-height: 100%;
+                letter-spacing: 0%;
+            }
+        }
+
+    }
+}
+
+/*------------------------------------- sec3-wrap ----------------------*/
+.sec3-wrap {
+
+    margin-top: 131px;
+
+    .cont3first {
+        background-image: url(/images/image\ 10.png);
+        gap: 330px;
+
+        .sec3-part {
+
+            margin-top: 105px;
+        }
+
+        button {
+            margin-top: 81px;
+        }
+    }
+
+    .cont3second {
+        gap: 155px;
+
+        .sec3-part {
+            margin-top: 77px;
+        }
+
+        button {
+            margin-top: 21px;
+        }
+    }
+
+    .sec3-cont {
+        background-color: #1F7AEB;
+        justify-content: center;
+
+        .sec3-part {
+            h1 {
+                font-family: "Inter", sans-serif;
+                font-weight: 800;
+                font-size: 32px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: white;
+            }
+
+            p {
+                font-family: "Inter", sans-serif;
+                font-weight: 300;
+                font-size: 15px;
+                color: white;
+                line-height: 100%;
+                letter-spacing: 0%;
+                margin-top: 17px;
+            }
+
+            a {
+                margin-top: 17px;
+                font-family: "Inter", sans-serif;
+                font-weight: 300;
+                font-size: 15px;
+                color: white;
+                line-height: 100%;
+                letter-spacing: 0%;
+                margin-top: 27px;
+                text-decoration: underline;
+            }
+
+            button {
+                width: 94px;
+                height: 41px;
+                background-color: white;
+                border-radius: 10px;
+                border: none;
+                font-family: "Inter", sans-serif;
+                font-weight: 600;
+                font-size: 12px;
+                line-height: 100%;
+                letter-spacing: 0%;
+
+            }
+        }
+    }
+}
+
+/*------------------------------------- foot ----------------------*/
+.foot {
+    background-color: black;
+    padding-left: 170px;
+    height: 301px;
+
+    .foot-part1 {
+        max-width: 1550px;
+        justify-content: space-between;
+        padding-right: 59px;
+
+        .foot-part1-1 {
+            margin-top: 50px;
+
+            p {
+                font-family: "Inter", sans-serif;
+                font-weight: 500;
+                font-size: 12px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: white;
+            }
+
+            .foot-social {
+                display: flex;
+            }
+        }
+
+        .foot-part1-2 {
+            margin-top: 50px;
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+
+            img {
+                max-height: 52px;
+                max-width: 152px;
+            }
+        }
+    }
+
+    .line {
+        justify-content: space-between;
+        max-width: 1550px;
+        margin-top: 34px;
+        height: 1px;
+        background-color: white;
+    }
+
+    .foot-part2 {
+        margin-top: 25px;
+
+        a {
+            margin-right: 27px;
+            color: white;
+            text-decoration: underline;
+            font-family: "Inter", sans-serif;
+            font-weight: 500;
+            font-size: 12px;
+            line-height: 100%;
+            letter-spacing: 0%;
+        }
+
+        .nonundeline{
+            text-decoration: none;
+        }
+
+        p {
+            margin-top: 23px;
+            color: #808080;
+            font-family: "Inter", sans-serif;
+            font-weight: 500;
+            font-size: 11px;
+            line-height: 140%;
+            letter-spacing: 0%;
+        }
+    }
+}
